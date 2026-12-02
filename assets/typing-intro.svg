@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 44" role="img" aria-label="Animated Typing Introduction">
+  <defs>
+    <clipPath id="typeLine1">
+      <rect x="0" y="0" width="0" height="44">
+        <animate attributeName="width" values="0;820;820;0;0" keyTimes="0;0.12;0.29;0.33;1" dur="18s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="typeLine2">
+      <rect x="0" y="0" width="0" height="44">
+        <animate attributeName="width" values="0;0;820;820;0;0" keyTimes="0;0.33;0.45;0.62;0.66;1" dur="18s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="typeLine3">
+      <rect x="0" y="0" width="0" height="44">
+        <animate attributeName="width" values="0;0;820;820;0" keyTimes="0;0.66;0.78;0.96;1" dur="18s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="818" height="42" rx="10" fill="#0D1117" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Line 1 -->
+  <g clip-path="url(#typeLine1)">
+    <text x="410" y="27.5" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="15.5" font-weight="600">
+      Xin chào! Mình là Đức Anh (Stephen) — Full-Stack Developer @ Rikkei
+    </text>
+  </g>
+
+  <!-- Line 2 -->
+  <g clip-path="url(#typeLine2)">
+    <text x="410" y="27.5" text-anchor="middle" fill="#818CF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="15.5" font-weight="600">
+      Xây dựng hệ thống Microservices, Web/Mobile, Cloud &amp; DevOps
+    </text>
+  </g>
+
+  <!-- Line 3 -->
+  <g clip-path="url(#typeLine3)">
+    <text x="410" y="27.5" text-anchor="middle" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="15.5" font-weight="600">
+      Tích hợp AI Assistant, RAG &amp; Semantic Vector Search (pgvector)
+    </text>
+  </g>
+</svg>
