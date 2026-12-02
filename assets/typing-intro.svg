@@ -21,22 +21,22 @@
 
   <!-- Line 1 -->
   <g clip-path="url(#typeLine1)">
-    <text x="410" y="27.5" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="15.5" font-weight="600">
-      Xin chào! Mình là Đức Anh (Stephen) — Full-Stack Developer @ Rikkei
+    <text x="410" y="27.5" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="15" font-weight="600">
+      Tran Duc Anh (Stephen) — Full-Stack Software Engineer @ Rikkei
     </text>
   </g>
 
   <!-- Line 2 -->
   <g clip-path="url(#typeLine2)">
-    <text x="410" y="27.5" text-anchor="middle" fill="#818CF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="15.5" font-weight="600">
-      Xây dựng hệ thống Microservices, Web/Mobile, Cloud &amp; DevOps
+    <text x="410" y="27.5" text-anchor="middle" fill="#818CF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="15" font-weight="600">
+      Distributed Microservices, Web/Mobile Apps, Cloud &amp; DevOps
     </text>
   </g>
 
   <!-- Line 3 -->
   <g clip-path="url(#typeLine3)">
-    <text x="410" y="27.5" text-anchor="middle" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="15.5" font-weight="600">
-      Tích hợp AI Assistant, RAG &amp; Semantic Vector Search (pgvector)
+    <text x="410" y="27.5" text-anchor="middle" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="15" font-weight="600">
+      Applied AI — LLM Assistants, RAG &amp; Semantic Search (pgvector)
     </text>
   </g>
 </svg>
