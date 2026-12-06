@@ -1,0 +1,332 @@
+{
+ "key": "e7af758c",
+ "stars": 4,
+ "contributions": 1045,
+ "repos": 17,
+ "followers": 0,
+ "languages": [
+  [
+   "TypeScript",
+   5284815
+  ],
+  [
+   "JavaScript",
+   2368317
+  ],
+  [
+   "Go",
+   1867598
+  ],
+  [
+   "Rust",
+   894973
+  ],
+  [
+   "HTML",
+   719905
+  ],
+  [
+   "CSS",
+   378018
+  ],
+  [
+   "Java",
+   270129
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 1,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 12,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 41,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 20,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 17,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 19,
+  "longest": 19
+ },
+ "pins": [
+  {
+   "name": "media",
+   "url": "https://github.com/TranDucAnh3103/media",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "note",
+   "url": "https://github.com/TranDucAnh3103/note",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "CodeGraphTool",
+   "url": "https://github.com/TranDucAnh3103/CodeGraphTool",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "GolangGitToolAutoUpload",
+   "url": "https://github.com/java-web-service-stephenduc/GolangGitToolAutoUpload",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "wavelink-audio-app",
+   "url": "https://github.com/TranDucAnh3103/wavelink-audio-app",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "NodePilot",
+   "url": "https://github.com/TranDucAnh3103/NodePilot",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "wavelink-audio-app",
+   "url": "https://github.com/TranDucAnh3103/wavelink-audio-app",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "CodeGraphTool",
+   "url": "https://github.com/TranDucAnh3103/CodeGraphTool",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "media",
+   "url": "https://github.com/TranDucAnh3103/media",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "work-flow-create-video",
+   "url": "https://github.com/TranDucAnh3103/work-flow-create-video",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "fxz-harness",
+   "url": "https://github.com/TranDucAnh3103/fxz-harness",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "Chicky_Clucky",
+   "url": "https://github.com/TranDucAnh3103/Chicky_Clucky",
+   "text": "website bán hàng thức ăn nhanh chuỗi gà rán",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "ferrit-rust",
+   "url": "https://github.com/TranDucAnh3103/ferrit-rust",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "ferrit",
+   "url": "https://github.com/TranDucAnh3103/ferrit",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "rust-learning",
+   "url": "https://github.com/TranDucAnh3103/rust-learning",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "edgetube-turbo",
+   "url": "https://github.com/TranDucAnh3103/edgetube-turbo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "TranDucAnh3103",
+   "url": "https://github.com/TranDucAnh3103/TranDucAnh3103",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "E-learing",
+   "url": "https://github.com/TranDucAnh3103/E-learing",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ToolAutomationGitPush-stephenDuc",
+   "url": "https://github.com/TranDucAnh3103/ToolAutomationGitPush-stephenDuc",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "truyenchu",
+   "url": "https://github.com/TranDucAnh3103/truyenchu",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "javaAdvance",
+   "url": "https://github.com/TranDucAnh3103/javaAdvance",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "note",
+   "url": "https://github.com/TranDucAnh3103/note",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ]
+}

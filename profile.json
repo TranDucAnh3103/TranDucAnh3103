@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "login": "TranDucAnh3103",
+  "seed": "#0EA5E9",
+  "seedFromAvatar": true,
+  "scheme": "expressive",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "buttons",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Tran Duc Anh",
+    "subtitle": "Full-Stack Engineer building Microservices, Cloud & AI systems.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      { "icon": "work", "label": "Rikkei" },
+      { "icon": "location_on", "label": "Vietnam" },
+      { "icon": "mail", "label": "tranducanh31032006@gmail.com" }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "deployed_code",
+        "label": "Ekila Academy LMS — 8-module Java Spring Boot 4 Microservices, Next.js 16 & Expo"
+      },
+      {
+        "icon": "hub",
+        "label": "Backend & Architecture — Java Spring Cloud, Go (Gin/Fiber), Node.js, Kafka, OpenFGA"
+      },
+      {
+        "icon": "cloud",
+        "label": "Cloud, DevOps & AI — Docker, CI/CD, Traefik, AWS, Vercel, RAG & pgvector Search"
+      },
+      {
+        "icon": "mail",
+        "label": "Direct contact — tranducanh31032006@gmail.com"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Core engineering stack",
+    "groups": [
+      {
+        "title": "Backend",
+        "items": [
+          { "icon": "brand:openjdk", "label": "Java 21/25" },
+          { "icon": "brand:springboot", "label": "Spring Boot & Cloud" },
+          { "icon": "brand:go", "label": "Go (Gin / Fiber)" },
+          { "icon": "brand:nodedotjs", "label": "Node.js" },
+          { "icon": "brand:express", "label": "Express.js" },
+          { "icon": "brand:apachekafka", "label": "Kafka" }
+        ]
+      },
+      {
+        "title": "Frontend & Mobile",
+        "items": [
+          { "icon": "brand:typescript", "label": "TypeScript" },
+          { "icon": "brand:nextdotjs", "label": "Next.js" },
+          { "icon": "brand:react", "label": "React" },
+          { "icon": "brand:tailwindcss", "label": "Tailwind CSS" },
+          { "icon": "brand:expo", "label": "React Native / Expo" },
+          { "icon": "brand:vite", "label": "Vite" }
+        ]
+      },
+      {
+        "title": "Database & Storage",
+        "items": [
+          { "icon": "brand:postgresql", "label": "PostgreSQL" },
+          { "icon": "brand:mysql", "label": "MySQL" },
+          { "icon": "brand:mongodb", "label": "MongoDB" },
+          { "icon": "brand:redis", "label": "Redis" },
+          { "icon": "brand:sqlite", "label": "SQLite" },
+          { "icon": "brand:minio", "label": "MinIO S3" }
+        ]
+      },
+      {
+        "title": "Cloud",
+        "items": [
+          { "icon": "cloud", "label": "AWS (CloudWatch)" },
+          { "icon": "brand:vercel", "label": "Vercel" },
+          { "icon": "brand:render", "label": "Render" },
+          { "icon": "brand:supabase", "label": "Supabase" },
+          { "icon": "brand:cloudflare", "label": "Cloudflare" }
+        ]
+      },
+      {
+        "title": "DevOps",
+        "items": [
+          { "icon": "brand:docker", "label": "Docker & Compose" },
+          { "icon": "brand:githubactions", "label": "GitHub Actions" },
+          { "icon": "brand:circleci", "label": "CircleCI" },
+          { "icon": "brand:traefikproxy", "label": "Traefik" },
+          { "icon": "brand:nginx", "label": "Nginx" }
+        ]
+      },
+      {
+        "title": "AI & Search",
+        "items": [
+          { "icon": "brand:openrouter", "label": "OpenRouter / Grok LLM" },
+          { "icon": "brand:huggingface", "label": "RAG & Embeddings" },
+          { "icon": "brand:postgresql", "label": "pgvector Search" },
+          { "icon": "brand:graphql", "label": "CodeGraph" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "wavelink-audio-app",
+      "note",
+      "Chicky_Clucky",
+      "NodePilot",
+      "CodeGraphTool",
+      "media"
+    ],
+    "overrides": {
+      "wavelink-audio-app": {
+        "text": "Web, PWA & Mobile audiobook and YouTube podcast player with background playback & live sync.",
+        "icon": "headphones",
+        "shape": "cookie"
+      },
+      "note": {
+        "text": "MemoStack AI — Smart note platform with LLM Assistant chatbot and Supabase pgvector search.",
+        "icon": "edit_note",
+        "shape": "clover"
+      },
+      "Chicky_Clucky": {
+        "text": "Fast-food ordering storefront and chain operations system on Spring Cloud & Kafka microservices.",
+        "icon": "restaurant",
+        "shape": "sunny"
+      },
+      "NodePilot": {
+        "text": "Single-binary Home Server Control Center in Go Fiber & React for Docker and systemd telemetry.",
+        "icon": "terminal",
+        "shape": "flower"
+      },
+      "CodeGraphTool": {
+        "text": "Desktop app in Go & Wails v2 for interactive CodeGraph symbol indexing and ER diagram inspection.",
+        "icon": "hub",
+        "shape": "cookie12"
+      },
+      "media": {
+        "text": "MediaHub — Full-stack media platform in Go & React with Telegram MTProto storage and HTTP Range streaming.",
+        "icon": "perm_media",
+        "shape": "gem"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      { "icon": "brand:gmail", "url": "mailto:tranducanh31032006@gmail.com" },
+      { "icon": "brand:discord", "url": "https://discord.gg/stephenduc" },
+      { "icon": "brand:facebook", "url": "https://facebook.com/stephen.duc.2006" },
+      { "icon": "brand:instagram", "url": "https://instagram.com/_xt.Stephen_" }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "headphones",
+        "label": "WaveLink Live",
+        "url": "https://wavelink-audio-app.zhost.education/home",
+        "style": "filled"
+      },
+      {
+        "icon": "edit_note",
+        "label": "MemoStack AI",
+        "url": "https://notestephen.vercel.app/",
+        "style": "filled"
+      },
+      {
+        "icon": "school",
+        "label": "Ekila LMS API",
+        "url": "https://lms-api.ekila.vn/",
+        "style": "tonal"
+      },
+      {
+        "icon": "translate",
+        "label": "Tiếng Việt",
+        "url": "https://github.com/TranDucAnh3103/TranDucAnh3103/blob/main/README.vi.md",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
