@@ -1,7 +1,7 @@
 {
- "key": "ce9f4ac7",
+ "key": "ae28daab",
  "stars": 4,
- "contributions": 1066,
+ "contributions": 1069,
  "repos": 17,
  "followers": 0,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Go",
-   2092708
+   2190808
   ],
   [
    "Rust",
@@ -118,9 +118,13 @@
    {
     "c": 4,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,8 +132,8 @@
   ]
  ],
  "streak": {
-  "current": 21,
-  "longest": 21
+  "current": 22,
+  "longest": 22
  },
  "pins": [
   {
