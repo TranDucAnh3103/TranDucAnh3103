@@ -1,8 +1,8 @@
 {
- "key": "a38006ea",
- "stars": 4,
- "contributions": 1075,
- "repos": 17,
+ "key": "2384f83e",
+ "stars": 5,
+ "contributions": 1083,
+ "repos": 18,
  "followers": 0,
  "languages": [
   [
@@ -11,11 +11,11 @@
   ],
   [
    "JavaScript",
-   2325076
+   2427747
   ],
   [
    "Go",
-   2320184
+   2338612
   ],
   [
    "Rust",
@@ -23,11 +23,11 @@
   ],
   [
    "HTML",
-   561444
+   563314
   ],
   [
    "CSS",
-   369614
+   433691
   ],
   [
    "Java",
@@ -121,11 +121,15 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 17,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -184,6 +188,24 @@
  ],
  "all": [
   {
+   "name": "fxz-harness",
+   "url": "https://github.com/TranDucAnh3103/fxz-harness",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "Chicky_Clucky",
+   "url": "https://github.com/TranDucAnh3103/Chicky_Clucky",
+   "text": "website bán hàng thức ăn nhanh chuỗi gà rán",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
    "name": "NodePilot",
    "url": "https://github.com/TranDucAnh3103/NodePilot",
    "text": "",
@@ -220,8 +242,8 @@
    "topics": []
   },
   {
-   "name": "work-flow-create-video",
-   "url": "https://github.com/TranDucAnh3103/work-flow-create-video",
+   "name": "portfolio",
+   "url": "https://github.com/TranDucAnh3103/portfolio",
    "text": "",
    "fork": false,
    "stars": 0,
@@ -229,21 +251,12 @@
    "topics": []
   },
   {
-   "name": "fxz-harness",
-   "url": "https://github.com/TranDucAnh3103/fxz-harness",
+   "name": "work-flow-create-video",
+   "url": "https://github.com/TranDucAnh3103/work-flow-create-video",
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "Go",
-   "topics": []
-  },
-  {
-   "name": "Chicky_Clucky",
-   "url": "https://github.com/TranDucAnh3103/Chicky_Clucky",
-   "text": "website bán hàng thức ăn nhanh chuỗi gà rán",
-   "fork": true,
-   "stars": 0,
-   "language": "Java",
+   "language": "JavaScript",
    "topics": []
   },
   {
