@@ -1,17 +1,17 @@
 {
- "key": "2384f83e",
+ "key": "69dbc78c",
  "stars": 5,
- "contributions": 1083,
- "repos": 18,
+ "contributions": 1062,
+ "repos": 14,
  "followers": 0,
  "languages": [
   [
    "TypeScript",
-   4228217
+   3893221
   ],
   [
    "JavaScript",
-   2427747
+   2426019
   ],
   [
    "Go",
@@ -23,15 +23,15 @@
   ],
   [
    "HTML",
-   563314
+   561977
   ],
   [
    "CSS",
-   433691
+   429969
   ],
   [
    "Java",
-   270129
+   61867
   ]
  ],
  "days": [
@@ -269,24 +269,6 @@
    "topics": []
   },
   {
-   "name": "ferrit",
-   "url": "https://github.com/TranDucAnh3103/ferrit",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "rust-learning",
-   "url": "https://github.com/TranDucAnh3103/rust-learning",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "edgetube-turbo",
    "url": "https://github.com/TranDucAnh3103/edgetube-turbo",
    "text": "",
@@ -316,24 +298,6 @@
   {
    "name": "ToolAutomationGitPush-stephenDuc",
    "url": "https://github.com/TranDucAnh3103/ToolAutomationGitPush-stephenDuc",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "truyenchu",
-   "url": "https://github.com/TranDucAnh3103/truyenchu",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "javaAdvance",
-   "url": "https://github.com/TranDucAnh3103/javaAdvance",
    "text": "",
    "fork": false,
    "stars": 0,
