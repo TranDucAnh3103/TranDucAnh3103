@@ -14,7 +14,7 @@
 
 <a href="https://github.com/TranDucAnh3103/Chicky_Clucky"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-chicky-clucky-dark.svg"><img src="assets/project-chicky-clucky-light.svg" width="49%" alt="Chicky_Clucky"></picture></a>&nbsp;<a href="https://github.com/TranDucAnh3103/NodePilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nodepilot-dark.svg"><img src="assets/project-nodepilot-light.svg" width="49%" alt="NodePilot"></picture></a>
 
-<a href="https://github.com/TranDucAnh3103/CodeGraphTool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-codegraphtool-dark.svg"><img src="assets/project-codegraphtool-light.svg" width="49%" alt="CodeGraphTool"></picture></a>&nbsp;<a href="https://github.com/TranDucAnh3103/media"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-media-dark.svg"><img src="assets/project-media-light.svg" width="49%" alt="media"></picture></a>
+<a href="https://github.com/TranDucAnh3103/CodeGraphTool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-codegraphtool-dark.svg"><img src="assets/project-codegraphtool-light.svg" width="49%" alt="CodeGraphTool"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
